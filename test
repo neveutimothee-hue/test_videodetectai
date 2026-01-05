@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoDetect AI — Trouvez n’importe quelle vidéo instantanément</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #0A0D14;
+      color: #F5F7FA;
+      font-family: 'Inter', sans-serif;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #00E0FF, #FF4E6A);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glow {
+      box-shadow: 0 0 25px rgba(0, 224, 255, 0.3);
+    }
+    .hover-glow:hover {
+      box-shadow: 0 0 40px rgba(0, 224, 255, 0.5);
+      transform: scale(1.05);
+      transition: all 0.3s ease-in-out;
+    }
+  </style>
+</head>
+
+<body class="overflow-x-hidden">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center px-8 py-6 border-b border-gray-800">
+    <h1 class="text-2xl font-bold gradient-text">VideoDetect AI</h1>
+    <a href="#identifier" class="bg-[#00E0FF] text-[#0A0D14] font-semibold px-5 py-2 rounded-full hover:scale-105 transition-all">Identifier une vidéo</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="text-center py-24 px-8">
+    <h2 class="text-5xl md:text-6xl font-extrabold mb-6 gradient-text leading-tight">
+      L’IA qui retrouve <br> l’origine de n’importe quelle vidéo 🎬
+    </h2>
+    <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-10">
+      Vous voyez un extrait sur TikTok, Instagram ou la TV ?  
+      <br>VideoDetect AI identifie instantanément la vidéo complète, le film, la série, ou la source originale.
+    </p>
+    <a href="#identifier" class="bg-[#00E0FF] text-[#0A0D14] font-semibold px-8 py-4 rounded-full glow hover-glow transition-all text-lg">
+      Identifier une vidéo maintenant
+    </a>
+  </section>
+
+  <!-- Animation -->
+  <section class="flex justify-center mb-20">
+    <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_uwRksy.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+  </section>
+
+  <!-- Features -->
+  <section class="px-8 py-20 bg-[#0F131A] rounded-t-3xl">
+    <h3 class="text-3xl font-bold text-center mb-12 gradient-text">Pourquoi VideoDetect AI ?</h3>
+    <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+      <div class="p-6 rounded-2xl bg-[#141A22] border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">🎥 Instantané</h4>
+        <p class="text-gray-400">Prenez un extrait ou un clip, et notre IA trouve le contenu complet en quelques secondes.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-[#141A22] border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">🧠 Intelligent</h4>
+        <p class="text-gray-400">Basé sur la reconnaissance audio et visuelle, avec apprentissage automatique pour détecter même les vidéos virales.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-[#141A22] border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">🌍 Universel</h4>
+        <p class="text-gray-400">Fonctionne sur mobile et web, pour TikTok, Instagram, YouTube, films et séries.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases -->
+  <section class="px-8 py-20">
+    <h3 class="text-3xl font-bold text-center mb-12 gradient-text">Pour qui ?</h3>
+    <div class="max-w-4xl mx-auto space-y-10">
+      <div>
+        <h4 class="text-xl font-semibold mb-2">👩‍💻 Utilisateurs de réseaux sociaux</h4>
+        <p class="text-gray-400">Vous regardez un extrait TikTok et vous voulez retrouver le film original ? VideoDetect AI le fait pour vous en un instant.</p>
+      </div>
+      <div>
+        <h4 class="text-xl font-semibold mb-2">🎬 Fans de cinéma et de séries</h4>
+        <p class="text-gray-400">Trouvez facilement le titre, les acteurs, la description et des suggestions similaires.</p>
+      </div>
+      <div>
+        <h4 class="text-xl font-semibold mb-2">💼 Plateformes & Créateurs</h4>
+        <p class="text-gray-400">Intégrez notre API B2B pour détecter les vidéos et améliorer l’engagement de vos utilisateurs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Models -->
+  <section class="px-8 py-20 bg-[#0F131A] rounded-3xl">
+    <h3 class="text-3xl font-bold text-center mb-12 gradient-text">Modèles économiques</h3>
+    <div class="grid md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+      <div class="bg-[#141A22] p-6 rounded-2xl border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">Freemium avec publicités</h4>
+        <p class="text-gray-400">Accès gratuit avec publicité. Idéal pour la croissance virale rapide.</p>
+      </div>
+      <div class="bg-[#141A22] p-6 rounded-2xl border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">Abonnement Premium</h4>
+        <p class="text-gray-400">Sans pub, avec historique complet et recommandations personnalisées.</p>
+      </div>
+      <div class="bg-[#141A22] p-6 rounded-2xl border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">API B2B</h4>
+        <p class="text-gray-400">Intégrez VideoDetect AI à votre plateforme et offrez la reconnaissance vidéo à vos utilisateurs.</p>
+      </div>
+      <div class="bg-[#141A22] p-6 rounded-2xl border border-gray-800 hover-glow">
+        <h4 class="text-xl font-semibold mb-2">Données anonymisées</h4>
+        <p class="text-gray-400">Analysez les tendances vidéo pour mieux comprendre les comportements de visionnage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="identifier" class="text-center py-24">
+    <h3 class="text-4xl font-bold mb-6 gradient-text">Prêt à découvrir votre prochaine vidéo ?</h3>
+    <p class="text-gray-300 mb-10">Essayez maintenant — votre curiosité mérite une réponse.</p>
+    <a href="#" class="bg-[#00E0FF] text-[#0A0D14] font-semibold px-10 py-4 rounded-full text-lg glow hover-glow transition-all">
+      Identifier une vidéo 🎬
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-800 text-center py-10 text-gray-500 text-sm">
+    © 2026 VideoDetect AI. Tous droits réservés.  
+    <br> Conçu avec 💙 pour les curieux du monde vidéo.
+  </footer>
+
+</body>
+</html>
